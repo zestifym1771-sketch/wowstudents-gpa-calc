@@ -1,0 +1,24 @@
+{
+  "name": "wowstudents-gpa-calc",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & MCP server for unweighted/weighted GPA, final-grade needed calculations, and flashcard CSV-to-Anki TSV conversion. Built by WowStudents.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://wowstudents.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zestifym1771-sketch/wowstudents-gpa-calc.git"
+  },
+  "bin": {
+    "wowstudents-gpa-calc": "./bin/cli.mjs",
+    "wowstudents-gpa-mcp": "./bin/mcp.mjs"
+  },
+  "exports": { ".": "./src/gpa.mjs" },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "keywords": ["gpa", "calculator", "students", "education", "study", "flashcards", "anki", "mcp", "cli"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/gpa.test.mjs",
+    "mcp": "node ./bin/mcp.mjs"
+  }
+}
