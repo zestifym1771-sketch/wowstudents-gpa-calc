@@ -2,7 +2,7 @@
 
 Zero-dependency CLI & MCP server for unweighted/weighted GPA and final-grade-needed math.
 
-Want **100 free university GPA, AP/IB exam score, and final-grade calculators, plus 6 FSRS-5 flashcard modes and local PDF-to-flashcards conversion (no login)**? Visit **[WowStudents](https://wowstudents.com/)** or the **[PDF to Flashcards Converter](https://wowstudents.com/books/pdf-to-cards/)**.
+Want **100 free university GPA, AP/IB exam score, and weighted final-grade calculators (zero login)**? Visit **[WowStudents](https://wowstudents.com/)** or the **[Final Grade Needed Calculator](https://wowstudents.com/tools/what-grade-do-i-need-final-calculator/)**.
 
 ## Quick Start
 
