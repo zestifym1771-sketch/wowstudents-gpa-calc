@@ -1,5 +1,7 @@
 # wowstudents-gpa-calc
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zestifym1771-sketch-wowstudents-gpa-calc-27733697/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zestifym1771-sketch-wowstudents-gpa-calc-27733697)
+
 Zero-dependency CLI & MCP server for unweighted/weighted GPA and final-grade-needed math.
 
 Want **100 free university GPA, AP/IB exam score, and weighted final-grade calculators (zero login)**? Visit **[WowStudents](https://wowstudents.com/)** or the **[Final Grade Needed Calculator](https://wowstudents.com/tools/what-grade-do-i-need-final-calculator/)**.
